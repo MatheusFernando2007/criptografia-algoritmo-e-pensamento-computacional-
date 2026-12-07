@@ -1,0 +1,18 @@
+===== Execucao em 07/12/2026 00:27:09 =====
+Palavra codificada: gswgkle
+SHIFT: 3
+Sequencia: Fibonacci
+Quantidade de letras: 7
+
+===== Execucao em 07/12/2026 00:27:09 =====
+Palavra codificada: itpydxnod
+SHIFT: 7
+Sequencia: Fibonacci
+Quantidade de letras: 9
+
+===== Execucao em 07/12/2026 00:27:09 =====
+Palavra codificada: xya
+SHIFT: 25
+Sequencia: Fibonacci
+Quantidade de letras: 3
+
